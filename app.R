@@ -6,9 +6,9 @@ library(waiter)
 library(purrr)
 library(bslib)
 source("global.R")
-# ------------------------------------------------
+# -----------------------------------------------
 # UI
-# ------------------------------------------------
+# -----------------------------------------------
 ui <- argonDashPage(
  title = "Busoga Project",
   sidebar = argonDashSidebar(
