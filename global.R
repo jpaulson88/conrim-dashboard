@@ -35,7 +35,7 @@ credentials <- do.call(rbind, lapply(conf, as.data.frame, stringsAsFactors = FAL
 
 #************ Read from Live API ***************# 
 # New form data from server live api call.
- vht_data_new <- fetch_live_data()
+vht_data_new <- fetch_live_data()
 
 # ------------------------------------------------
 # Source Data Prep
